@@ -626,3 +626,19 @@ article p,
   text-justify: auto;
   text-justify: inter-character;
 }
+
+/* Match section introductions to the full content width. */
+#projects > .section-heading,
+#publications > .section-heading {
+  width: 100%;
+  max-width: none;
+}
+
+#projects > .section-heading > p:not(.eyebrow),
+#publications > .section-heading > p:not(.eyebrow) {
+  width: 100%;
+  max-width: none;
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+}
