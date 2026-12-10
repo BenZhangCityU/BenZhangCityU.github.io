@@ -652,3 +652,8 @@ article p,
   font-size: clamp(0.45rem, 1.35vw, 0.8rem);
   letter-spacing: 0.04em;
 }
+
+/* Match the Chinese identity to the red affiliation font size. */
+.hero-copy > .seo-identity {
+  font-size: clamp(0.45rem, 1.35vw, 0.8rem);
+}
