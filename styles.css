@@ -657,3 +657,9 @@ article p,
 .hero-copy > .seo-identity {
   font-size: clamp(0.45rem, 1.35vw, 0.8rem);
 }
+
+/* Let the appointments timeline accommodate all three positions. */
+#experience > div:first-child .timeline {
+  grid-template-rows: none;
+  grid-auto-rows: 1fr;
+}
