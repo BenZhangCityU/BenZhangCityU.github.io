@@ -723,3 +723,9 @@ main > .section .section-heading {
     padding: 0 12px;
   }
 }
+
+/* Keep the profile name compact on desktop and mobile. */
+.hero-copy h1 {
+  font-size: clamp(1.65rem, 2.2vw, 2rem);
+  line-height: 1.15;
+}
