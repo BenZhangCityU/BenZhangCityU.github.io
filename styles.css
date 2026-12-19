@@ -513,7 +513,8 @@ article p,
   }
 
   .hkust-mark img {
-    width: min(230px, 100%);
+    width: 230px;
+    max-width: 100%;
   }
 
   .nav {
