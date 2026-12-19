@@ -674,3 +674,26 @@ article p,
   text-justify: inter-word;
   text-wrap: balance;
 }
+
+
+/* Follow the CV's single-column reading order below the profile. */
+main > .section .section-heading {
+  width: 100%;
+  max-width: none;
+}
+.project-grid,
+.feature-grid,
+.feature-grid article,
+.contact {
+  grid-template-columns: minmax(0, 1fr);
+}
+.feature-grid article {
+  gap: 10px;
+}
+.timeline {
+  grid-template-rows: none;
+  grid-auto-rows: auto;
+}
+.timeline article {
+  min-height: 0;
+}
