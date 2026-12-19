@@ -729,3 +729,11 @@ main > .section .section-heading {
   font-size: clamp(1.65rem, 2.2vw, 2rem);
   line-height: 1.15;
 }
+
+/* Justify the honors and academic service overview paragraphs. */
+#awards > .section-heading > p:not(.eyebrow),
+#academic-service > .section-heading > p:not(.eyebrow) {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+}
