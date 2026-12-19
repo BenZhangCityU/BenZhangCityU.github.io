@@ -1,13 +1,13 @@
 :root {
-  --bg: #f5f5f5;
+  --bg: #f4f6f8;
   --surface: #ffffff;
-  --ink: #202020;
-  --muted: #5d5d5d;
-  --line: #dedede;
-  --accent: #b5121b;
-  --accent-dark: #7d0c13;
-  --accent-soft: #f8e8e9;
-  --gold: #c99700;
+  --ink: #202c38;
+  --muted: #526170;
+  --line: #dce3e9;
+  --accent: #003974;
+  --accent-dark: #002b57;
+  --accent-soft: #edf3f8;
+  --gold: #a78337;
   --shadow: 0 12px 28px rgba(32, 32, 32, 0.08);
   --sticky-header-height: 0px;
 }
@@ -63,9 +63,9 @@ a:hover {
   padding: 10px 0 8px;
 }
 
-.cityu-mark img {
+.hkust-mark img {
   display: block;
-  width: clamp(145px, 16vw, 220px);
+  width: clamp(220px, 25vw, 340px);
   height: auto;
 }
 
@@ -79,7 +79,7 @@ a:hover {
 .nav {
   width: 100%;
   background: var(--accent);
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 3px solid var(--gold);
 }
 
 .nav-inner {
@@ -121,10 +121,10 @@ main {
   align-items: center;
   min-height: 520px;
   padding: 52px clamp(22px, 4vw, 56px);
-  border-bottom: 5px solid var(--accent);
+  border-bottom: 5px solid var(--gold);
   background:
     linear-gradient(90deg, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.84)),
-    linear-gradient(135deg, #ffffff 0%, #fff8f8 45%, #f6e3e4 100%);
+    linear-gradient(135deg, #ffffff 0%, #f7f9fc 45%, #e8eff6 100%);
 }
 
 .hero-copy h1 {
@@ -173,7 +173,7 @@ main {
 .profile-panel {
   padding: 28px;
   border: 1px solid var(--line);
-  border-top: 5px solid var(--accent);
+  border-top: 5px solid var(--gold);
   border-radius: 0;
   background: var(--surface);
   box-shadow: var(--shadow);
@@ -210,7 +210,7 @@ main {
 .profile-panel dl div {
   min-height: 112px;
   padding: 16px 18px;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--gold);
   border-radius: 0;
   background: var(--bg);
 }
@@ -277,7 +277,7 @@ dd {
 .timeline article {
   padding: 22px;
   border: 1px solid var(--line);
-  border-top: 4px solid var(--accent);
+  border-top: 4px solid var(--gold);
   border-radius: 0;
   background: var(--surface);
 }
@@ -452,7 +452,7 @@ article p,
 .contact-links a {
   padding: 14px 16px;
   border: 1px solid var(--line);
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--gold);
   border-radius: 0;
   background: var(--surface);
   color: var(--ink);
@@ -512,8 +512,8 @@ article p,
     padding: 8px 18px 7px;
   }
 
-  .cityu-mark img {
-    width: 135px;
+  .hkust-mark img {
+    width: min(230px, 100%);
   }
 
   .nav {
@@ -653,7 +653,7 @@ article p,
   letter-spacing: 0.04em;
 }
 
-/* Match the Chinese identity to the red affiliation font size. */
+/* Match the Chinese identity to the affiliation font size. */
 .hero-copy > .seo-identity {
   font-size: clamp(0.45rem, 1.35vw, 0.8rem);
 }
@@ -663,3 +663,4 @@ article p,
   grid-template-rows: none;
   grid-auto-rows: 1fr;
 }
+
