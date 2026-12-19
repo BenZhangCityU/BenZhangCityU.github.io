@@ -440,8 +440,9 @@ article p,
 }
 
 .contact h2 {
-  text-align: left;
-  text-justify: auto;
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
 }
 
 .contact-links {
