@@ -666,3 +666,11 @@ article p,
   grid-auto-rows: 1fr;
 }
 
+
+/* Keep every line of the collaboration heading aligned to both edges. */
+#contact h2 {
+  text-align: justify;
+  text-align-last: justify;
+  text-justify: inter-word;
+  text-wrap: balance;
+}
